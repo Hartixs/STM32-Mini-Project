@@ -1,0 +1,14 @@
+# Build artifacts
+Debug/
+Release/
+build/
+*.o
+*.elf
+*.map
+*.hex
+*.bin
+*.lst
+*.su
+
+# IDE settings
+.metadata/
